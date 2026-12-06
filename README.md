@@ -311,7 +311,7 @@ admin.html
         </nav>
         <br>
         <div style="background-image: url(bgornge2.png); height: 150px; border-radius: 15px; ; border: 9px solid rgb(22, 37, 37);">
-            <h1 style="background-color:rgba(211, 211, 211, 0.286); text-align: center;">Our Administration</h1>
+            <h1 style="background-color:rgba(211, 211, 211, 0.286); text-align: center;">Our Administration Team</h1>
         </div>
         <br>
         <br>
@@ -390,7 +390,7 @@ contact.html
         </nav>
         <br>
         <div style="background-image: url(bgornge2.png); height: 150px; border-radius: 15px; ; border: 9px solid rgb(22, 37, 37);">
-            <h1 style="background-color:rgba(211, 211, 211, 0.286); text-align: center;">Our Administration</h1>
+            <h1 style="background-color:rgba(211, 211, 211, 0.286); text-align: center;">More Information</h1>
         </div>
         <br>
         <br>
