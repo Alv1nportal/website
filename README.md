@@ -441,5 +441,12 @@ contact.html
 </html>        
 ~~~
 # OUTPUT:
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 133133" src="https://github.com/user-attachments/assets/fe9ddffa-e37c-4fd0-a375-b3a4decd7193" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 133150" src="https://github.com/user-attachments/assets/18727f77-ffeb-48ec-8177-0bfbbbdf837b" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 133239" src="https://github.com/user-attachments/assets/82bd8747-4e8d-434b-a84f-7b910951085e" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 133248" src="https://github.com/user-attachments/assets/aa13bf86-f20d-4736-b978-8012a34c5fc6" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-06 133605" src="https://github.com/user-attachments/assets/102777e7-7758-42a9-8183-acaab2091946" />
+
+
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
